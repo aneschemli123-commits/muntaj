@@ -19,7 +19,8 @@
 
 <div class="container">
     <!-- صورة المنتج -->
-    <img src="product.jpg" alt="منتج العناية بالبشرة">
+    <img src="product.jpg" alt="img.muntag
+        ">
     
     <h2>منتج العناية بالبشرة الأصلي</h2>
     <p>احصلي على بشرة صافية ومشرقة من أول إستعمال</p>
